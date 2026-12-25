@@ -1,0 +1,3 @@
+none logits bit-identical across fresh process: True | reversed compile order: True
+probe logits bit-identical across fresh process: True | reversed compile order: True
+none == probe logits: False | vocab entries differing 94.49%

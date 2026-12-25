@@ -1,0 +1,11 @@
+none launches 273
+probe launches 274
+rotated query: 10.3632% of 3145728 elements differ, max |diff| 0.0625
+5 elements differ from the split pipeline's query; (prompt, head, token, channel), rounded, split:
+    [0, 30, 57, 88] -0.451171875 -0.453125
+    [3, 25, 66, 21] -0.75390625 -0.7578125
+    [3, 25, 66, 85] 0.96875 0.9765625
+    [3, 25, 66, 107] -1.078125 -1.0859375
+    [7, 19, 90, 40] -0.8125 -0.81640625
+none+rounded q: yes-no [11.25, 11.5, 10.5, 11.0, 11.25, 11.75, 12.5, 11.75]
+  logits equal to probe world: False | vocab entries differing 20.38% | max |yes-no gap| to probe 0.25 | to none 4.75

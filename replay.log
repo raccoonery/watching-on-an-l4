@@ -1,0 +1,4 @@
+as is   vs none  query: equal=True  differ 0.0000%  max 0
+as is   vs probe query: equal=False  differ 10.3632%  max 0.0625
+rounded vs none  query: equal=False  differ 10.3630%  max 0.0625
+rounded vs probe query: equal=False  differ 0.0002%  max 0.0078125

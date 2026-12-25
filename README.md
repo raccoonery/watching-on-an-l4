@@ -53,6 +53,9 @@ Colab's `/content`.
     python aa.py && python analyze.py run1     # analyze.py needs no GPU: the run*.json here are enough
     python graft.py && python replay.py && python graft_rounded.py
 
+`analyze.py` says `identical=False` even for the twins. That's the stale `in_out_ptr` read described above: every output
+buffer matches (0 differ, of about 310).
+
 The first seal is the first 19 lines: `head -n 19 SEALED.md | sha256sum` matches `SEALED.sha256`.
 
 Code is MIT. The model and the question are Sauers'; go look at [his repo](https://github.com/SauersML/watching).
